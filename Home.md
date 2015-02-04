@@ -20,4 +20,5 @@ These can be set in the preferences under Java > Editor > Save Actions.
 * 	Remove unused imports
 * 	Remove unnecessary casts 
 
+
 4. Read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code 
