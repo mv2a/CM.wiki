@@ -14,11 +14,11 @@ Import this file into eclipse: The formatting preferences can be found under Jav
 3. In addition to the auto formatter, there are a few additional cleanup actions that can be applied automatically.
 These can be set in the preferences under Java > Editor > Save Actions. 
  
-*  	First make sure Format source code (all lines) and Organise imports are both checked.
-* 	Then check the Additional actions option and enable the actions below (only these actions - nothing more).
-* 	Add final modifier to private fields
-* 	Remove unused imports
-* 	Remove unnecessary casts 
+   *  	First make sure Format source code (all lines) and Organise imports are both checked.
+   * 	Then check the Additional actions option and enable the actions below (only these actions - nothing more).
+   * 	Add final modifier to private fields
+   * 	Remove unused imports
+   * 	Remove unnecessary casts 
 
 
 ****And last, read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code****
