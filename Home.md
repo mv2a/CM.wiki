@@ -8,7 +8,7 @@ Get the latest version of Eclipse 4 here:  http://www.eclipse.org/eclipse4/
 1. Once into Eclipse, install the SWT Designer (WindowBuilder)
 
 
-2. In the repository root there is a file called FormatterPreferences.xml. 
+2. In the repository root there is a file called _FormatterPreferences.xml_. 
 Import this file into eclipse: The formatting preferences can be found under Java > Code Style > Formatter.
 
 3. In addition to the auto formatter, there are a few additional cleanup actions that can be applied automatically.
@@ -21,4 +21,4 @@ These can be set in the preferences under Java > Editor > Save Actions.
 * 	Remove unnecessary casts 
 
 
-4. Read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code 
+_And last, read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code _
