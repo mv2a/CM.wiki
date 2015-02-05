@@ -1,2 +1,3 @@
 At least to start with...
 
+## Borrowing some point from [wiki.eclipse.org/Rich_Client_Platform](http://wiki.eclipse.org/Rich_Client_Platform)
