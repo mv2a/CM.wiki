@@ -9,3 +9,6 @@ At least to start with...
 * All applications based on RCP are guaranteed to have a _native_ look-n-feel on all the supported execution platforms.
 * A very efficient service oriented framework.
 * Is built on top of an extremely modular system, see [WhatIsOSGi](http://www.osgi.org/Technology/WhatIsOSGi) and [Equinox](http://eclipse.org/equinox/). Currently known as the best model to modularize Java.
+
+
+It is Industry standard. Many different companies develop new products based on RCP or port existing products to the platform. Many of these products have nothing to do with the Eclipse platform, but are only based on the same basic structure. Major well-known examples are **Nokia**, **Oracle **and **Borland**,  for a partial list, see [this list](http://www.eclipse.org/community/rcpcp.php)
