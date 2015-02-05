@@ -23,5 +23,7 @@ These can be set in the preferences under Java > Editor > Save Actions.
 You will need to have at least **JAVA 6** in order to build the Application.
 In order to build it over the command line, ensure that maven and java is on the path, then in the root of the repository do a _mvn clean && mvn install_
 
+_To import the project into Eclipse then I would recommend having a custom workspace just for this project. Then go to File > Import... > Existing Maven Projects. Point it to the root of the repository and make sure all sub-projects bundles are ticked._ Once all projects are imported then right click at the parent project > Run as > Maven Install. It will take a little while the first time... After maven finishes you need to set the target platform which can be found under the _net.leaobr.e4.rcp.cm.target_ project, open the eclipse4rcp.target and click on "Set as Target Platform". And now you can run the application, under _net.leaobr.e4.rcp.cm.product or net.leaobr.rcp.cm.product_ project there should be a _cm.product_ file, open it and search for the Run/Debug icon that appears inside it in the editor, that will allow you to launch the application in debug mode.
+
 
 ****And last, read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code**** (ignore the 'Live Editing' part, [bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=441171)) 
