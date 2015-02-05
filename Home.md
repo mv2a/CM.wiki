@@ -5,7 +5,7 @@ Install Maven 3: https://maven.apache.org/download.cgi
 
 Get the latest version of Eclipse **4** here:  http://www.eclipse.org/eclipse4/
 
-1. Once into Eclipse, install the SWT Designer (WindowBuilder)
+1. Once into Eclipse, install the [SWT Designer (WindowBuilder)](http://www.vogella.com/tutorials/EclipseWindowBuilder/article.html)
 
 
 2. In the repository root there is a file called _FormatterPreferences.xml_. 
