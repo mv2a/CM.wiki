@@ -21,4 +21,4 @@ These can be set in the preferences under Java > Editor > Save Actions.
    * 	Remove unnecessary casts 
 
 
-****And last, read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code****
+****And last, read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) (ignore the 'Live Editing' part, [bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=441171)) about the application model before jumping into code****
