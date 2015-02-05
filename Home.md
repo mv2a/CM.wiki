@@ -20,5 +20,8 @@ These can be set in the preferences under Java > Editor > Save Actions.
       * 	Remove unused imports
       * 	Remove unnecessary casts 
 
+You will need to have at least **JAVA 6** in order to build the Application.
+In order to build it over the command line, ensure that maven and java is on the path, then in the root of the repository do a _mvn clean && mvn install_
+
 
 ****And last, read this [short intro](http://eclipsesource.com/blogs/2012/05/10/eclipse-4-final-sprint-part-1-the-e4-application-model/) about the application model before jumping into code**** (ignore the 'Live Editing' part, [bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=441171)) 
