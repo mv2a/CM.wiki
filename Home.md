@@ -3,7 +3,7 @@
 
 Install Maven 3: https://maven.apache.org/download.cgi
 
-Get the latest version of Eclipse 4 here:  http://www.eclipse.org/eclipse4/
+Get the latest version of Eclipse **4** here:  http://www.eclipse.org/eclipse4/
 
 1. Once into Eclipse, install the SWT Designer (WindowBuilder)
 
