@@ -7,7 +7,7 @@ You will need to have at least **JAVA 6** in order to build the Application.
 
 
 ### Headless Build
-In order to build it over the command line then ensure that maven and java is on the environment path, navigate to the the root of the repository and do a _mvn clean && mvn install over the command line._ The compiled final executables will appear under net.leaobr.rcp.cm.product/target/products/net.leaobr.rcp.cm.product
+In order to build it over the command line then ensure that maven and java are set in the environment path, navigate to the the root of the repository and do a _mvn clean && mvn install_. The compiled final executables will appear under net.leaobr.rcp.cm.product/target/products/net.leaobr.rcp.cm.product
 
 
 ### Normal Build through Eclipse
