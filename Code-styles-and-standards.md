@@ -16,4 +16,4 @@ These can be set in the preferences under Java > Editor > Save Actions.
       *         Add missing '@Deprecated' annotations
       * 	Remove unnecessary casts 
 
-3. Include all plug-ins in Java Search: Windows > Preferences > Plug-in Development > Include all plug-ins
+3. Include all plug-ins in Java Search: Windows > Preferences > Plug-in Development > Include all plug-ins.
