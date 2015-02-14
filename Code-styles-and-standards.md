@@ -1,0 +1,1 @@
+Include all plug-ins in Java Search: Windows > Preferences > Plug-in Development > Include all plug-ins
