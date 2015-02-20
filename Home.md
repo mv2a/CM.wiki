@@ -3,7 +3,7 @@
 
 Install Maven 3: https://maven.apache.org/download.cgi
 
-You will need to have at least **JAVA 6** in order to build the Application.
+You will need to have at least **JAVA 7** in order to build the Application.
 
 
 ### Headless Build
