@@ -1,0 +1,1 @@
+http://www.opcoach.com/en/2013/05/dependencies-to-use-for-eclipse-4/
